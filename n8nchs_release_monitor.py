@@ -51,7 +51,7 @@ for handler in logger.handlers[:]:
 
 # 添加新的handlers
 # 文件处理器 - 使用UTF-8-BOM编码，这在Windows中更兼容
-log_file = 'github_monitor.log'
+log_file = 'n8nchs_monitor.log'
 # 如果日志文件已存在，先删除它
 if os.path.exists(log_file):
     try:
