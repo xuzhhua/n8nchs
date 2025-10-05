@@ -1,0 +1,17 @@
+{
+    "proxy": {
+        "enabled": false,
+        "http": "http://127.0.0.1:10808",
+        "https": "http://127.0.0.1:10808"
+    },
+    "check_interval": 86400,
+    "retry_interval": 600,
+    "extract_dir": "extracted",
+    "overwrite_files": true,
+    "dist_target_dir": "D:\\Programfiles\\n8n\\dist",
+    "post_commands": [
+        "cd /d D:\\ProgramFiles\\n8n",
+        "docker-compose pull",
+        "docker-compose up -d --remove-orphans"
+    ]
+}
